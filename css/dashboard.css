@@ -1,0 +1,42 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.navarbar{
+    padding: 20px;
+    background-color: pink;
+}
+.container{
+    width: 1280px;
+    margin: 0 auto;
+}
+.row1{
+    display: grid;
+    grid-template-columns: repeat(2, 20% 80%);
+    padding-top: 50px;
+}
+td,th{
+    border: 1px	solid blue;
+    padding: 10px 20px;
+}
+th{
+    background-color: aqua;
+}
+table{
+    border-collapse: collapse ;
+}
+tr:nth-child(2n+1){
+
+    background-color: azure;
+}
+img{
+    width: 150px;
+}
+.menu12{
+    padding-top: 30px;
+    margin-top: 80px;
+   border-top: 1px solid blackx;
+    margin-right: 30px;
+
+}
